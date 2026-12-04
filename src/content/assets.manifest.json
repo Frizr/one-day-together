@@ -1,0 +1,632 @@
+{
+  "assets": [
+    {
+      "key": "anniversary-morpho",
+      "runtimePath": "assets/anniversary/morpho.png",
+      "sha256": "e9b143300736e33bc25039ef799c41f5209c7f8b5841f838559655939c871a6c",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morpho_didius_Male_Dos_MHNT.jpg",
+      "creator": "Didier Descouens",
+      "license": "CC-BY-SA-4.0",
+      "sourceFile": [{"path": "Morpho didius Male Dos MHNT.jpg (1280 px preview)", "sha256": "e0967eef5982190017099f745af93e867b1620a343bc5e3d9c2f1b14582aec6b"}],
+      "original": false,
+      "width": 336,
+      "height": 336
+    },
+    {
+      "key": "anniversary-rose",
+      "runtimePath": "assets/anniversary/rose.png",
+      "sha256": "033fba485f9759d0302c52a345c2e1d23bd11d3ddb6cdaf5ec05ddba21c4c76b",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_rose_with_black_background.jpg",
+      "creator": "Photo by Laitche",
+      "license": "CC-BY-SA-4.0",
+      "sourceFile": [{"path": "Red rose with black background.jpg (1280 px preview)", "sha256": "fb72af87bc1ba05b745ad7e5903d8b734f095627980c9bc4c9b4d80ae15f781c"}],
+      "original": false,
+      "width": 336,
+      "height": 336
+    },
+    {
+      "key": "anniversary-coast",
+      "runtimePath": "assets/anniversary/coast.png",
+      "sha256": "ab88fe6711b6c65da99e23dc9fdf422a965747d4b7d80813510da365de22eba9",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pang_Nga_bay.jpg",
+      "creator": "Stéphane Bidouze",
+      "license": "CC-BY-SA-4.0",
+      "sourceFile": [{"path": "Pang Nga bay.jpg (1280 px preview)", "sha256": "4ded174cc9102f227a2fff47bff55da53b7c8c3cbe314a290d14088cb1fef2d0"}],
+      "original": false,
+      "width": 448,
+      "height": 300
+    },
+    {
+      "key": "anniversary-garden",
+      "runtimePath": "assets/anniversary/garden.png",
+      "sha256": "4b78462b745e6b8edc536ec75d974b1df2e22627e7be035c5efcca2768d43f0c",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_path.jpg",
+      "creator": "Unidentified 19th-century painter",
+      "license": "Public Domain Mark 1.0",
+      "sourceFile": [{"path": "Forest path.jpg (960 px preview)", "sha256": "c65dbd318c09a79d7fc213e81248b290b0a41907ac17a130842c089077ee4e4e"}],
+      "original": false,
+      "width": 320,
+      "height": 392
+    },
+    {
+      "key": "player",
+      "runtimePath": "assets/sprites/player.png",
+      "sha256": "297a10f0788ad5fcd75fd4d85b89bd0fb66929acd71d346271be2e81370ef98c",
+      "sourceUrl": "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+      "creator": "Pulse Games; original additions by the project",
+      "license": "CC0-1.0",
+      "sourceFile": [
+        {
+          "path": "npc/npc1_sheet.png",
+          "sha256": "4140ac3336976fbc846a33a9fe98e9cc97e12a0200b388241cf0f030ebc1572d"
+        }
+      ],
+      "original": true,
+      "width": 64,
+      "height": 64,
+      "frames": {
+        "width": 16,
+        "height": 16,
+        "rows": [
+          "down",
+          "up",
+          "left",
+          "right"
+        ],
+        "columns": 4,
+        "idleColumn": 0,
+        "walkFps": 8
+      }
+    },
+    {
+      "key": "partner",
+      "runtimePath": "assets/sprites/partner.png",
+      "sha256": "567be684ab9dc85d9d8a47cdc5efd51e846b5630b0a639511d6e1af6403cc1da",
+      "sourceUrl": "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+      "creator": "Pulse Games; original additions by the project",
+      "license": "CC0-1.0",
+      "sourceFile": [
+        {
+          "path": "npc/npc2_sheet.png",
+          "sha256": "c0ff35b2ed5387355a7a10afc054966d62c3a2b048c79e843c9a674a0937b299"
+        }
+      ],
+      "original": true,
+      "width": 64,
+      "height": 64,
+      "frames": {
+        "width": 16,
+        "height": 16,
+        "rows": [
+          "down",
+          "up",
+          "left",
+          "right"
+        ],
+        "columns": 4,
+        "idleColumn": 0,
+        "walkFps": 8
+      }
+    },
+    {
+      "key": "barista",
+      "runtimePath": "assets/props/barista.png",
+      "sha256": "7987fbf00eeeada0ad8fdb6eb9af15e194e6ce802a197ff12c00fac054d0fad3",
+      "sourceUrl": "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+      "creator": "Pulse Games",
+      "license": "CC0-1.0",
+      "sourceFile": [
+        {
+          "path": "npc/npc2_sheet.png",
+          "sha256": "c0ff35b2ed5387355a7a10afc054966d62c3a2b048c79e843c9a674a0937b299"
+        }
+      ],
+      "original": false,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "key": "world",
+      "runtimePath": "assets/tilesets/world.png",
+      "sha256": "f1fa018e4f2654e443e2d39d29e24fd071efc5b153dc977b63717d5f379b9bf4",
+      "sourceUrl": "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+      "creator": "Pulse Games; original additions by the project",
+      "license": "CC0-1.0",
+      "sourceFile": [
+        {
+          "path": "terrain_day/classroom_tile.png",
+          "sha256": "5b0ad72a31d3c5574f49771bea07f4f003db1f0a0a7e6ea76cced93b954ae77c"
+        },
+        {
+          "path": "terrain_day/wood_floor_1.png",
+          "sha256": "c031e96073f9ba0ecc3c73766b7667606bd24bf9014208e569e1d74d9dbf0d85"
+        },
+        {
+          "path": "terrain_day/wood_floor_2.png",
+          "sha256": "8291909abecbe3f44c06ed882bb220be8075bef83342a9ed954d9b4d9de407f7"
+        },
+        {
+          "path": "terrain_night/sidewalk.png",
+          "sha256": "b9b3a05cd00e1d9169cf3ede8e06a3dc76414a37393dad5b72a9bae007307b53"
+        }
+      ],
+      "original": true,
+      "width": 272,
+      "height": 16
+    },
+    {
+      "key": "dialogue",
+      "runtimePath": "assets/portraits/dialogue.png",
+      "sha256": "033eb8330d88016bee6f2118c4f062b3fc7bede1d31bfff1398d3dcb3999c614",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 240,
+      "height": 144,
+      "portraitLayout": {
+        "width": 48,
+        "height": 48,
+        "speakers": [
+          "player",
+          "partner",
+          "npc"
+        ],
+        "expressions": [
+          "neutral",
+          "smile",
+          "shy",
+          "soft",
+          "surprised"
+        ]
+      }
+    },
+    {
+      "key": "airport",
+      "runtimePath": "assets/scenery/airport.png",
+      "sha256": "f906c2e0651cf17b95009ef6f55a0611114f75ab8492d75036c9b8543c3c15f7",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 480,
+      "height": 96
+    },
+    {
+      "key": "cafe",
+      "runtimePath": "assets/scenery/cafe.png",
+      "sha256": "85778cd1698af1d229d157be7874e091d0ddecd3bbbecc2367732dc489d6cec3",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 480,
+      "height": 96
+    },
+    {
+      "key": "home",
+      "runtimePath": "assets/scenery/home.png",
+      "sha256": "76ecc3786eb0cf742e41b63fd2eba05f011e3325a14e84c66da0f528c04294ca",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 480,
+      "height": 96
+    },
+    {
+      "key": "rooftop",
+      "runtimePath": "assets/scenery/rooftop.png",
+      "sha256": "d4f721f268a0e45a032683b2f05227123b8f9233a6861d46e31b9d66714d2762",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 480,
+      "height": 96
+    },
+    {
+      "key": "plant",
+      "runtimePath": "assets/props/plant.png",
+      "sha256": "67188bd155e5516972d59c074687aa10a99db616ea71ffa568f1b87b56c28a8a",
+      "sourceUrl": "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+      "creator": "Pulse Games; original additions by the project",
+      "license": "CC0-1.0",
+      "sourceFile": [
+        {
+          "path": "props/potted_plant.png",
+          "sha256": "2e80e0d082179995163605cffbae0c04ae629e4b2d286bbe21ed1ba16b506c01"
+        }
+      ],
+      "original": true,
+      "width": 24,
+      "height": 29
+    },
+    {
+      "key": "bench",
+      "runtimePath": "assets/props/bench.png",
+      "sha256": "1588df27341863b193c9d79f9990a5aea8cd757f8475420f11252c5fa9adc6a0",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 76,
+      "height": 24
+    },
+    {
+      "key": "luggage",
+      "runtimePath": "assets/props/luggage.png",
+      "sha256": "536e52c764afcf180ce2ab931a76d88a7a8fb63ddbb4fce1efb480a9da98ec70",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 18,
+      "height": 23
+    },
+    {
+      "key": "island",
+      "runtimePath": "assets/props/island.png",
+      "sha256": "d646c5c4dbdea4c8e0bd07efdd643e55159314c96eec3653d88811334caa752e",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 63,
+      "height": 33
+    },
+    {
+      "key": "door",
+      "runtimePath": "assets/props/door.png",
+      "sha256": "8607fc1535851d8bc5e3c201b7a199b3dff8436b1ac7c003a58aff0e57c603e9",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 20,
+      "height": 44
+    },
+    {
+      "key": "door_open",
+      "runtimePath": "assets/props/door_open.png",
+      "sha256": "3b6685e0d53439478d15540b9feaff84e33fcead7bb40321748d6ecb23bfeedf",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 20,
+      "height": 44
+    },
+    {
+      "key": "counter",
+      "runtimePath": "assets/props/counter.png",
+      "sha256": "1242de40750487f5638cfda4fa985c22dd411ce5f5654191f8ee8af586fae096",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 132,
+      "height": 44
+    },
+    {
+      "key": "chair_back",
+      "runtimePath": "assets/props/chair_back.png",
+      "sha256": "fb36e6165f4a7048b3c5d20f0b641d7363ad70105d3b0bce53592d6d322606e9",
+      "sourceUrl": "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+      "creator": "Pulse Games",
+      "license": "CC0-1.0",
+      "sourceFile": [
+        {
+          "path": "props/chair.png",
+          "sha256": "410901f0ce586e9d7d5f237678db5aedc83b653367d37c4df67883ddc1973042"
+        }
+      ],
+      "original": false,
+      "width": 16,
+      "height": 16
+    },
+    {
+      "key": "table_chair",
+      "runtimePath": "assets/props/table_chair.png",
+      "sha256": "fcd6f3f233e6104b672a57e5f4316e82f14c763c735b6ae59e8bd2b73361a5ae",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 21,
+      "height": 21
+    },
+    {
+      "key": "cup_tea",
+      "runtimePath": "assets/props/cup_tea.png",
+      "sha256": "b528bf6a663db7990b01653f3d27e8628d7ebfedea96bd19ce0b692b83b36efe",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 9,
+      "height": 9
+    },
+    {
+      "key": "cup_coffee",
+      "runtimePath": "assets/props/cup_coffee.png",
+      "sha256": "0da9e41e8aced3d815e6360d53dd038440a88a80ff515529c7f95543792ff6e2",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 9,
+      "height": 9
+    },
+    {
+      "key": "served_plate",
+      "runtimePath": "assets/props/served_plate.png",
+      "sha256": "38291908cd7e034e5eaf245d682d4f083cf8181743c5fb156e388be784e22511",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 15,
+      "height": 9
+    },
+    {
+      "key": "cafe_table",
+      "runtimePath": "assets/props/cafe_table.png",
+      "sha256": "64055f1410df8e41c38dca0ca563aa0123e6f0cbb43330947f86f832edea9354",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 48,
+      "height": 30
+    },
+    {
+      "key": "dinner_table",
+      "runtimePath": "assets/props/dinner_table.png",
+      "sha256": "17cbdc820d54daa57058eace21526230fb58cd7726e74d8c8dafddcb4082faf2",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 66,
+      "height": 30
+    },
+    {
+      "key": "shelf",
+      "runtimePath": "assets/props/shelf.png",
+      "sha256": "c97240df91ba2797db1a2c72c8aca65184effe6c7615a70332ceb4fd344cd7e1",
+      "sourceUrl": "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+      "creator": "Pulse Games; original additions by the project",
+      "license": "CC0-1.0",
+      "sourceFile": [
+        {
+          "path": "props/bookshelf.png",
+          "sha256": "540f2270cbb8cd23ab9c29e6f5f432cfd57b409610a2773f1b5f177388145340"
+        }
+      ],
+      "original": true,
+      "width": 45,
+      "height": 39
+    },
+    {
+      "key": "desk",
+      "runtimePath": "assets/props/desk.png",
+      "sha256": "de91be778f7c1e84c4324b24b3dc5d171cfb9d2bc6701f441c43894c8337f284",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 65,
+      "height": 25
+    },
+    {
+      "key": "kitchen",
+      "runtimePath": "assets/props/kitchen.png",
+      "sha256": "7fda8b090ce5cc06ea8557887a2908e63e49a2cd6d33c33a719ca7671ef80397",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 96,
+      "height": 37
+    },
+    {
+      "key": "sofa",
+      "runtimePath": "assets/props/sofa.png",
+      "sha256": "0f18851696c6c0637f2f098bab6b3097d29e7f2f46a239e05e219c4eba4e52b2",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 76,
+      "height": 31
+    },
+    {
+      "key": "bed",
+      "runtimePath": "assets/props/bed.png",
+      "sha256": "5f9ec72b5636d132c2148845aa6e3bcb989b9de7209805d4def41b73124dc80e",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 67,
+      "height": 38
+    },
+    {
+      "key": "blanket",
+      "runtimePath": "assets/props/blanket.png",
+      "sha256": "1c3f39e29971e9751eacbd09f33e467e877d679d75f51f4efcc300b7585095eb",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 65,
+      "height": 24
+    },
+    {
+      "key": "rooftop_planter",
+      "runtimePath": "assets/props/rooftop_planter.png",
+      "sha256": "62f6759aa069cec77952f6c521919bca574f980848934ddb3f50d20558fb8a52",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 60,
+      "height": 28
+    },
+    {
+      "key": "lantern",
+      "runtimePath": "assets/props/lantern.png",
+      "sha256": "320c9709febdcfa473f1d18c45e80c37ed0d3ec08e2184c25e284f0bb5f7cf02",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 18,
+      "height": 18
+    },
+    {
+      "key": "photo_booth",
+      "runtimePath": "assets/props/photo_booth.png",
+      "sha256": "a624d52ee996de490bfdd07f8a717fd90f542bc6cebd507e27a24b3f06c319aa",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 42,
+      "height": 44
+    },
+    {
+      "key": "shelf_photo",
+      "runtimePath": "assets/props/shelf_photo.png",
+      "sha256": "79f01230b48fc2624bfb3d6036d55371256cf923a8d949790a92e13fc2866533",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project artwork",
+      "sourceFile": [],
+      "original": true,
+      "width": 9,
+      "height": 15
+    },
+    {
+      "key": "font-title",
+      "runtimePath": "assets/fonts/pixelify-latin.woff2",
+      "sha256": "4a5633a0c9c1b73abd133a56d3716c2d8df2ed03cb987346f72194aeb224f382",
+      "sourceUrl": "https://fonts.google.com/specimen/Pixelify+Sans",
+      "creator": "Pixelify Sans Project Authors",
+      "license": "OFL-1.1",
+      "sourceFile": [
+        {
+          "path": "CHylV-3HFUT7aC4iv1TxGDR9Jn0Eiw.woff2",
+          "sha256": "4a5633a0c9c1b73abd133a56d3716c2d8df2ed03cb987346f72194aeb224f382"
+        }
+      ],
+      "original": false
+    },
+    {
+      "key": "font-thai",
+      "runtimePath": "assets/fonts/noto-thai.woff2",
+      "sha256": "1f5a173641bbcb3ca4fb0a986858b6b07f8cd5dd2ed61236b40548c7a3c7292f",
+      "sourceUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+Thai",
+      "creator": "Noto Project Authors",
+      "license": "OFL-1.1",
+      "sourceFile": [
+        {
+          "path": "iJWQBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcdfKI2hX2g.woff2",
+          "sha256": "1f5a173641bbcb3ca4fb0a986858b6b07f8cd5dd2ed61236b40548c7a3c7292f"
+        }
+      ],
+      "original": false
+    },
+    {
+      "key": "music-intro",
+      "runtimePath": "assets/audio/a-kind-of-hope.mp3",
+      "sha256": "a77005eedef0953fc947c1672bb023102a1c7a3bca1b432dcbb624a7c0c86ff2",
+      "sourceUrl": "https://www.scottbuckley.com.au/library/a-kind-of-hope/",
+      "creator": "Scott Buckley",
+      "license": "CC-BY-4.0",
+      "sourceFile": [
+        {
+          "path": "AKindOfHope.mp3",
+          "sha256": "d0dc554c0db9ea208b4f59e4f0c1b4446aa7ef622c7bfeffca278130a46c51f1"
+        }
+      ],
+      "original": false
+    },
+    {
+      "key": "music-day",
+      "runtimePath": "assets/audio/together.mp3",
+      "sha256": "ff0dc20b6e922936d8f44d054de947b60c0d42bb6bbd113e0effc794a7dda08a",
+      "sourceUrl": "https://opengameart.org/content/snowy-cozyness-calm-pianoguitar",
+      "creator": "MouthlessGames",
+      "license": "CC-BY-3.0",
+      "sourceFile": [
+        {
+          "path": "A Warm Fireplace_0.ogg",
+          "sha256": "39e7599f1419cb12dfb21ff1b45750bd514be0054516102a9235b869b9313d10"
+        }
+      ],
+      "original": false
+    },
+    {
+      "key": "music-night",
+      "runtimePath": "assets/audio/where-i-belong.mp3",
+      "sha256": "8df5a3b18539b9b9bd45179e78a8af1be89072d8f9a1d6a2f0f40c0024a4337c",
+      "sourceUrl": "https://opengameart.org/content/where-i-belong-relaxing-guitarpiano",
+      "creator": "migfus20",
+      "license": "CC-BY-4.0",
+      "sourceFile": [
+        {
+          "path": "where_i_belong_2.mp3",
+          "sha256": "5c06aba80afeab5b49a9954470e53f8710e1edc5dddbbe3fd230369c8e166433"
+        }
+      ],
+      "original": false
+    },
+    {
+      "key": "confirm",
+      "runtimePath": "assets/audio/confirm.mp3",
+      "sha256": "e8c63fe6f6a7b3cf3950952bbff6a1904f7e5d45e4d078c84358fa24c8a556d2",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project audio",
+      "sourceFile": [],
+      "original": true
+    },
+    {
+      "key": "shutter",
+      "runtimePath": "assets/audio/shutter.mp3",
+      "sha256": "e458252a7717076d52ac8d2d351183107a8f3cbe3da42d7546cf7fe1ce3bb41d",
+      "sourceUrl": null,
+      "creator": "One Day, Together",
+      "license": "Original project audio",
+      "sourceFile": [],
+      "original": true
+    }
+  ]
+}

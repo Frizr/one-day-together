@@ -1,0 +1,8 @@
+{
+  "player": "",
+  "partner": "",
+  "anniversary": "",
+  "favorites": { "tea": "", "coffee": "", "meal": "" },
+  "memories": [],
+  "ending": { "message": "", "transcript": "" }
+}

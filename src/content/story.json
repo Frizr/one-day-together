@@ -1,0 +1,22 @@
+{
+  "reunion": {
+    "lines": [["partner", "reunion.1", "smile"], ["player", "reunion.2", "soft"], ["partner", "reunion.3", "shy"], ["player", "reunion.4", "soft"], ["partner", "reunion.5", "smile"]],
+    "flag": "reunion"
+  },
+  "order": {
+    "lines": [["npc", "order.1", "smile"], ["partner", "order.2", "neutral"], ["player", "order.3", "smile"]],
+    "flag": "ordered"
+  },
+  "date": {
+    "lines": [["player", "date.1", "soft"], ["partner", "date.2", "shy"], ["player", "date.3", "smile"], ["partner", "date.4", "soft"], ["player", "date.5", "smile"]],
+    "flag": "dateComplete"
+  },
+  "meal": {
+    "lines": [["partner", "meal.1", "neutral"], ["player", "meal.2", "smile"], ["partner", "meal.3", "soft"], ["player", "meal.4", "surprised"], ["partner", "meal.5", "shy"]],
+    "flag": "mealComplete"
+  },
+  "stars": {
+    "lines": [["partner", "stars.1", "smile"], ["player", "stars.2", "neutral"], ["partner", "stars.3", "soft"], ["player", "stars.4", "soft"], ["partner", "stars.5", "shy"]],
+    "flag": "endingUnlocked"
+  }
+}

@@ -1,0 +1,20 @@
+One Day, Together — Anniversary artwork
+
+Morpho wing texture: “Morpho didius Male Dos MHNT.jpg” by Didier Descouens.
+https://commons.wikimedia.org/wiki/File:Morpho_didius_Male_Dos_MHNT.jpg
+CC BY-SA 4.0. Cropped, background removed, color adjusted, and sampled into animated ASCII.
+
+Rose texture: “Red rose with black background.jpg”, photo by Laitche.
+https://commons.wikimedia.org/wiki/File:Red_rose_with_black_background.jpg
+CC BY-SA 4.0. Cropped, color adjusted, and sampled into animated ASCII.
+
+Bay scenery: “Pang Nga bay.jpg” by Stéphane Bidouze.
+https://commons.wikimedia.org/wiki/File:Pang_Nga_bay.jpg
+CC BY-SA 4.0. Resized, color adjusted, and sampled into animated ASCII.
+
+Garden scenery: “Forest path”, unknown artist, 19th century. Public domain.
+https://commons.wikimedia.org/wiki/File:Forest_path.jpg
+Cropped, color adjusted, and sampled into animated ASCII.
+
+The adapted Morpho, rose, and bay textures remain licensed CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/

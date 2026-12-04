@@ -1,0 +1,12 @@
+/*
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/vercel.json
+!/src/
+!/public/
+/src/content/couple.local.json
+/src/content/private/
+.env*

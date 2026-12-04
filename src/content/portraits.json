@@ -1,0 +1,6 @@
+{
+  "width": 48,
+  "height": 48,
+  "speakers": ["player", "partner", "npc"],
+  "expressions": ["neutral", "smile", "shy", "soft", "surprised"]
+}

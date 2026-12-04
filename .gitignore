@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-private/
+.asset-staging/
+.reanimate/
+test-results/
+playwright-report/
+src/content/couple.local.json
+src/content/private/
+.env*
+.vercel/

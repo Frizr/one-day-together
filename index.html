@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#171922">
+    <meta name="description" content="An imagined day together, from arrivals to the stars.">
+    <style>html:has(#app[data-boot]) { background: #090708; color-scheme: dark; } #app[data-boot] { visibility: hidden; }</style>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%232d2537'/%3E%3Cpath d='M7 2h2v3h2v2h3v2h-3v2H9v3H7v-3H5V9H2V7h3V5h2z' fill='%23f2cd96'/%3E%3C/svg%3E">
+    <title>One Day, Together</title>
+  </head>
+  <body>
+    <main id="app" data-boot aria-label="One Day, Together">
+      <section id="screen" aria-label="Game">
+        <div id="game-container" aria-hidden="true"></div>
+        <div id="screen-status" role="status">Loading…</div>
+      </section>
+      <section id="interface"></section>
+      <dialog id="modal"></dialog>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

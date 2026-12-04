@@ -1,0 +1,79 @@
+body:has(.anniversary-intro) #app { visibility: hidden; }
+body:has(.anniversary-intro) { background: #090708; }
+
+.anniversary-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: 1fr;
+  overflow: auto;
+  overscroll-behavior: contain;
+  outline: none;
+  color: #e7c6b9;
+  background: #090708;
+}
+
+.anniversary-intro canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.intro-letter {
+  align-self: center;
+  justify-self: center;
+  width: min(100%, 630px);
+  padding: 16px clamp(19px, 5vw, 58px);
+  display: grid;
+  justify-items: center;
+  gap: clamp(9px, 2vh, 17px);
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.intro-letter h1 {
+  color: #ffe0c8;
+  font: 400 clamp(38px, 7.5vw, 76px)/1.04 Georgia, 'Noto Sans Thai', serif;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.anniversary-intro:not([data-still]) .intro-letter h1 {
+  opacity: var(--title-light, 0);
+  mask-image: linear-gradient(to bottom, #000 calc(var(--title-edge, 0%) - 16%), transparent calc(var(--title-edge, 0%) + 8%));
+  text-shadow: 0 .08em .32em #090708;
+}
+.intro-letter h1:lang(th) { font-family: 'Noto Sans Thai', system-ui, sans-serif; line-height: 1.22; letter-spacing: -.028em; }
+.intro-letter p { font-size: clamp(.9rem, 2vw, 1.03rem); max-width: 44ch; }
+.intro-letter p:nth-last-child(3), .intro-letter .intro-date { color: #ffc7a8; }
+.intro-letter .intro-date { font-size: .78rem; overflow-wrap: anywhere; }
+.intro-unrevealed { opacity: 0; visibility: hidden; }
+.anniversary-intro:not([data-still]) .intro-letter :is(p, button) { transition: opacity 700ms ease-out; }
+
+.intro-status {
+  position: fixed;
+  inset-inline: 16px;
+  bottom: max(7vh, env(safe-area-inset-bottom));
+  text-align: center;
+  color: #f6dfce;
+  font: italic clamp(.97rem, 2.8vw, 1.35rem)/1.35 Georgia, 'Noto Sans Thai', serif;
+  text-shadow: 0 2px 12px #090708, 0 0 7px #090708;
+}
+.intro-status:lang(th) { font-family: 'Noto Sans Thai', sans-serif; font-style: normal; }
+
+button.intro-enter { margin-top: 4px; padding-inline: 1.4em; background: #f8b394; border-color: #fac2a8; color: #281415; box-shadow: none; }
+button.intro-enter:hover { background: #ffd5b6; }
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .intro-letter { padding-block: 6px; gap: 5px; }
+  .intro-letter h1 { font-size: clamp(30px, 10dvh, 45px); }
+  .intro-letter p { max-width: 57ch; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anniversary-intro .intro-letter :is(p, button) { transition: none; }
+}

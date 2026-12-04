@@ -1,0 +1,74 @@
+{
+  "plant": {
+    "depth": 0
+  },
+  "bench": {
+    "depth": 0
+  },
+  "luggage": {
+    "depth": 0
+  },
+  "island": {
+    "depth": 0
+  },
+  "door": {
+    "depth": 0
+  },
+  "door_open": {
+    "depth": 0
+  },
+  "counter": {
+    "depth": 0
+  },
+  "chair_back": {
+    "depth": 0
+  },
+  "table_chair": {
+    "depth": 0
+  },
+  "cup_tea": {
+    "depth": 0
+  },
+  "cup_coffee": {
+    "depth": 0
+  },
+  "served_plate": {
+    "depth": 0
+  },
+  "cafe_table": {
+    "depth": 0
+  },
+  "dinner_table": {
+    "depth": 0
+  },
+  "shelf": {
+    "depth": 0
+  },
+  "desk": {
+    "depth": 0
+  },
+  "kitchen": {
+    "depth": 0
+  },
+  "sofa": {
+    "depth": 0
+  },
+  "bed": {
+    "depth": 0
+  },
+  "blanket": {
+    "depth": -1
+  },
+  "rooftop_planter": {
+    "depth": 0
+  },
+  "lantern": {
+    "depth": 0
+  },
+  "photo_booth": {
+    "depth": 0
+  },
+  "shelf_photo": {
+    "depth": 0
+  }
+}
