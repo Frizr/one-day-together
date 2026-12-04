@@ -73,7 +73,20 @@ test('the fullscreen ASCII film opens on the coast and fades the music into the 
   await page.clock.runFor(2500);
   expect((await frame()) !== formingButterfly, 'the butterfly opens its wings before the bouquet').toBe(true);
   await page.screenshot({ path: info.outputPath('03a-butterfly.png') });
-  await page.clock.fastForward(6500);
+  await page.clock.fastForward(3030);
+  const visibleBouquet = await canvas.evaluate((source: HTMLCanvasElement) => {
+    const { width, height } = source;
+    const pixels = source.getContext('2d')!.getImageData(
+      Math.floor(width * .27), Math.floor(height * .09), Math.floor(width * .46), Math.floor(height * .7),
+    ).data;
+    let warmPixels = 0;
+    for (let i = 0; i < pixels.length; i += 4) {
+      if (pixels[i] > pixels[i + 2] * 1.25 && pixels[i] * pixels[i + 3] > 255 * 100) warmPixels++;
+    }
+    return warmPixels;
+  });
+  expect(visibleBouquet, 'the incoming bouquet is already visible as the butterfly leaves').toBeGreaterThan(100);
+  await page.clock.fastForward(3470);
   await expect(opening).toHaveAttribute('data-phase', 'bouquet');
   const brightBackground = () => canvas.evaluate((source: HTMLCanvasElement) => {
     const pixels = source.getContext('2d')!.getImageData(0, 0, Math.floor(source.width * .20), Math.floor(source.height * .84)).data;
@@ -161,7 +174,7 @@ test('the fullscreen ASCII film opens on the coast and fades the music into the 
   });
   const gameMusic = page.waitForResponse((response) => response.url().endsWith('/audio/together.mp3') && response.ok());
   await opening.getByRole('button', { name: 'Surprise!' }).click();
-  await expect(page.locator('.intro-splash')).toHaveCount(0);
+  await expect(page.locator('#anniversary')).toHaveAttribute('data-leaving', 'true');
   await expect(opening).toHaveCount(0);
   await gameMusic;
   expect(await introTrack!.evaluate((track) => (track as HTMLAudioElement).paused)).toBe(true);

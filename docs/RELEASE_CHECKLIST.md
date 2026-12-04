@@ -99,6 +99,13 @@ The generic production preview at `/` reached the title with 368,091 encoded res
 - Real-time measurements on Windows in Brave (muted, 1024×576 desktop and 390×844 touch emulation at DPR 3): before the change, the phase averages ranged from 35.3 to 48.1 draws/s. With the shared clock and hidden game paused, the average by phase was 26.0/25.7 (flight), 28.8/27.8 (butterfly), 30/30 (bouquet), 29.1/28.2 (morph), 30/30 (heart), and 28.6/30 (letter reveal). The 95th-percentile frame interval was 34.8–38.0 ms across those samples. These are Canvas draws on the desktop browser, not physical-phone display measurements.
 - A separate startup trace taken alongside browser tests counted 30 flight draws per second for six consecutive seconds after the initial two seconds, where long main-thread tasks caused drops. With WebGL disabled, the hidden game's draw counter stayed fixed during the intro and began increasing again after entering the airport.
 
+## Intro scene transitions
+
+- The flight and butterfly overlap in their exit and entry, the bouquet rises into view during the butterfly's departure, and its rotation eases into the exact pose used for the heart morph. Captions fade across cuts, and the drifting glyphs change color gradually.
+- The animated handoff keeps the letter visible while the airport prepares. The letter steps out before the dark layer fades, so the two screens' headings do not overlap. Input is enabled at the end of the fade. Reduce Motion reveals the ready game directly.
+- The deployed baseline and the local preview were sampled in Brave at matching 960×540 timings, with a second local check at 390×844. At 16.83 s the warm subject crop had zero bright pixels on the deployed version and 25,404 locally. See `.reanimate/anniversary/scene-bridges/comparison.jpg`.
+- All 10 end-to-end tests passed before the final handoff refinement. After separating the letter fade from the airport reveal, build and all four intro tests passed again. A Brave capture at 320 ms into the handoff showed the letter fully hidden and the airport visible while game input was still locked.
+
 ## Before sending the gift
 
 - [ ] Play on the recipient's actual phone; confirm audio, portrait usability, dialogue readability, and the 8–15 minute pacing target. Review the Thai translation with a fluent speaker.

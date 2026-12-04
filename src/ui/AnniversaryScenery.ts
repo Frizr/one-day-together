@@ -164,6 +164,7 @@ export function anniversaryScenery(context: CanvasRenderingContext2D) {
 
   function driftingCharacters(age: number, opacity: number, warmth: number) {
     const unit = Math.max(7, Math.min(11, width / 90));
+    const color = `rgb(${Math.round(211 + 41 * warmth)} ${Math.round(237 - 8 * warmth)} ${Math.round(255 - 48 * warmth)})`;
     for (const mote of motes) {
       const glint = .5 + .5 * Math.sin(age * (.85 + mote.depth) + mote.phase);
       const travel = (mote.y + age * (mote.heart ? .012 : .018 + .051 * mote.depth)) % 1;
@@ -172,7 +173,7 @@ export function anniversaryScenery(context: CanvasRenderingContext2D) {
       const headroom = Math.min(1, travel * 10, (1 - travel) * 12);
       const aroundSubject = Math.min(1, .16 + Math.hypot((x / width - .5) * 2.45, (y / height - .47) * 1.8));
       context.font = `600 ${Math.round(unit * (.65 + .55 * mote.depth))}px monospace`;
-      context.fillStyle = mote.heart ? '#f77b96' : warmth > .5 ? '#fce5cf' : '#d3edff';
+      context.fillStyle = mote.heart ? '#f77b96' : color;
       context.globalAlpha = opacity * headroom * aroundSubject * (.26 + mote.depth * .48) * (.50 + .50 * glint);
       const shape = mote.heart ? 4 : mote.depth > .78 && glint > .76 ? 3 : mote.depth > .55 ? 2 : mote.depth > .28 ? 1 : 0;
       context.fillText(driftMarks[shape], x, y);

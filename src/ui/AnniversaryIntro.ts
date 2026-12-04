@@ -10,6 +10,10 @@ const length = 60;
 const letterBeats = [49, 52, 55];
 const artSettles = 49;
 const frameDuration = 1000 / 30;
+const cues = [
+  ['flight', butterflyAt], ['butterfly', bouquetAt], ['bouquet', bouquetMorph.start],
+  ['morph', bouquetMorph.end], ['heart', letterReveal], ['letter', Infinity],
+] as const;
 
 export function showAnniversaryIntro(
   app: HTMLElement, text: (key: string) => string, anniversary: string, settings: Settings,
@@ -57,12 +61,17 @@ export function showAnniversaryIntro(
   const options = { signal: listeners.signal };
 
   function render() {
-    const phase = elapsed < butterflyAt ? 'flight' : elapsed < bouquetAt ? 'butterfly'
-      : elapsed < bouquetMorph.start ? 'bouquet' : elapsed < bouquetMorph.end ? 'morph' : elapsed < letterReveal ? 'heart' : 'letter';
+    const cue = cues.findIndex(([, end]) => elapsed < end);
+    const [phase, end] = cues[cue];
     if (phase !== screen.dataset.phase) {
       screen.dataset.phase = phase;
       status.textContent = phase === 'letter' ? '' : text(`intro.phase.${phase}`);
       letter.hidden = phase !== 'letter';
+    }
+    if (phase !== 'letter') {
+      const start = cues[cue - 1]?.[1] ?? filmStart - 1;
+      const fade = Math.max(0, Math.min(1, (elapsed - start) / .38, (end - elapsed) / .38));
+      status.style.opacity = String(fade * fade * (3 - 2 * fade));
     }
     if (phase === 'letter') {
       const opening = Math.max(0, Math.min(1, (elapsed - letterReveal - .15) / 2.85));
@@ -179,6 +188,7 @@ export function showAnniversaryIntro(
     status.textContent = paused ? text('intro.paused') : screen.dataset.phase === 'letter'
       ? '' : text(`intro.phase.${screen.dataset.phase}`);
     if (paused) {
+      status.style.opacity = '1';
       cancelFrame();
       clearPointer();
     } else resume();
@@ -200,6 +210,19 @@ export function showAnniversaryIntro(
       track.load();
     }
     await enter(fade);
+    if (!screen.dataset.still && !preference.matches && !document.hidden) {
+      screen.dataset.leaving = 'true';
+      letter.animate(
+        [{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateY(-8px)' }],
+        { duration: 160, easing: 'ease-in', fill: 'forwards' },
+      );
+      await screen.animate([{ opacity: 1 }, { opacity: 0 }], {
+        delay: 160,
+        duration: 380,
+        easing: 'cubic-bezier(.4, 0, .2, 1)',
+        fill: 'forwards',
+      }).finished.catch(() => undefined);
+    }
     screen.remove();
     app.inert = false;
     done();

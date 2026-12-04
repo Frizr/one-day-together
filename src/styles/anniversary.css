@@ -1,4 +1,4 @@
-body:has(.anniversary-intro) #app { visibility: hidden; }
+body:has(.anniversary-intro:not([data-leaving])) #app { visibility: hidden; }
 body:has(.anniversary-intro) { background: #090708; }
 
 .anniversary-intro {

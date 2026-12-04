@@ -11,13 +11,20 @@ export const bouquetMorph = { start: 36.4, end: 42 };
 export const letterReveal = 46;
 const butterflyStart = 21.2;
 const butterflyEnd = 29;
-const bouquetTurn = (time: number) => -.32 + (time - bouquetAt) * 2 * Math.PI / 6.2;
+const bouquetStart = bouquetAt - 1.25;
 const clamp = (value: number) => Math.max(0, Math.min(1, value));
 const wave = (value: number) => (1 + Math.sin(value)) / 2;
 const ease = (value: number) => {
   const time = clamp(value);
   return time * time * (3 - 2 * time);
 };
+function bouquetTurn(time: number) {
+  const settlingDuration = .9;
+  const settling = clamp((time - bouquetMorph.start + settlingDuration) / settlingDuration);
+  // Ease to a stop at the exact angle sampled by the glyph morph.
+  const rotationTime = time + settlingDuration * settling ** 2 * (1 - settling);
+  return -.32 + (rotationTime - bouquetAt) * 2 * Math.PI / 6.2;
+}
 const noise = (seed: number) => {
   const bits = Math.imul(seed ^ 0x9e3779b9, 0x85ebca6b);
   return (Math.imul(bits ^ (bits >>> 13), 0xc2b2ae35) >>> 0) / 4294967296;
@@ -164,7 +171,7 @@ export function anniversaryFilm(context: CanvasRenderingContext2D, playMotion = 
             return rgb([r, g, b]);
           });
           morph.push({
-            from, to, colors, lag: clamp(.55 + from.y / bouquetSize) * .24,
+            from, to, colors, lag: clamp(.48 + from.y / bouquetSize) * .12,
             startOpacity: source.opacity(from), endOpacity: target.opacity(to),
           });
         });
@@ -269,7 +276,7 @@ export function anniversaryFilm(context: CanvasRenderingContext2D, playMotion = 
   }
 
   function flight(time: number) {
-    const alpha = (.6 + .4 * ease((time - 12.2) / 1.2)) * (1 - ease((time - 20.8) / 1.8));
+    const alpha = (.6 + .4 * ease((time - 12.2) / 1.2)) * (1 - ease((time - butterflyStart) / 1.55));
     const travel = ease((time - 13.3) / 8.4);
     const horizon = height * .58;
     const dawn = ease((time - 15.8) / 4.4);
@@ -377,16 +384,18 @@ export function anniversaryFilm(context: CanvasRenderingContext2D, playMotion = 
 
   function bouquet(time: number) {
     if (!projectBouquet) return;
-    const opening = ease((time - bouquetAt) / .85);
+    const opening = ease((time - bouquetStart) / 1.55);
+    const lift = (1 - opening) * bouquetSize * .065;
     context.font = `600 ${bouquetFont}px monospace`;
     for (const point of projectBouquet(bouquetTurn(time))) {
-      glyph(point, point.x, point.y, opening);
+      glyph(point, point.x, point.y + lift, opening);
     }
   }
 
   function butterflyFlight(time: number) {
     const age = time - butterflyStart;
     const entry = ease(age / 1.65);
+    const exitLight = 1 - ease((time - (butterflyEnd - 1.04)) / 1.04);
     const bank = ease((time - 26.4) / 1.05);
     const exit = clamp((time - 26.8) / (butterflyEnd - 26.8)) ** 1.52;
     const glide = Math.exp(-((age - 4.65) ** 2) / .29);
@@ -425,7 +434,7 @@ export function anniversaryFilm(context: CanvasRenderingContext2D, playMotion = 
         const wingPosition = Math.abs(point.x) / (butterflySize * .46);
         const shine = side !== 0 && Math.abs(wingPosition - wingLight) < .07 && wingPosition > .14 && point.opacity > .65;
         glyph(point, centerX + (x * rollCos - y * rollSin) * perspective,
-          centerY + (x * rollSin + y * rollCos) * perspective, point.opacity * entry * exposure,
+          centerY + (x * rollSin + y * rollCos) * perspective, point.opacity * entry * exitLight * exposure,
           shine ? glint : point);
       }
     }
@@ -446,10 +455,10 @@ export function anniversaryFilm(context: CanvasRenderingContext2D, playMotion = 
     nearY = (pointer.y - .47) * height;
     presence = pointer.presence;
     context.save();
-    if (elapsed >= 12.2 && elapsed < 22.6) flight(elapsed);
+    if (elapsed >= 12.2 && elapsed < butterflyStart + 1.55) flight(elapsed);
     if (elapsed >= 21) backdrop(elapsed, ease((elapsed - 21) / 2.6) * (1 - .67 * ease((elapsed - 44.3) / 4.7)));
     if (elapsed >= butterflyStart && elapsed < butterflyEnd) butterflyFlight(elapsed);
-    if (elapsed >= bouquetAt && elapsed < bouquetMorph.start) bouquet(elapsed);
+    if (elapsed >= bouquetStart && elapsed < bouquetMorph.start) bouquet(elapsed);
     if (elapsed >= bouquetMorph.start && elapsed < bouquetMorph.end) join(elapsed);
     if (elapsed >= bouquetMorph.end) heart(elapsed);
     context.restore();
